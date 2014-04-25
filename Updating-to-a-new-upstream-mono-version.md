@@ -15,6 +15,6 @@ This document explains the workflow when updating to a new upstream mono version
 
         git merge -s ours develop
 
-
+More to be done here...
 
 https://docs.google.com/a/sil.org/spreadsheet/ccc?key=0At1DviyNgumNdFU4RGEzUTM4QnQ1N0RPQ3o4cUI1S3c&usp=sharing
