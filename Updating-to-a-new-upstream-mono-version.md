@@ -29,6 +29,11 @@ This document explains the workflow when updating to a new upstream mono version
 
    (replacing `90b2fcd` with the commit sha1 of the merge commit) then open `/tmp/commits` in an editor and copy the contents to the clipboard, then paste it in the first column of the spreadsheet.
 
+9. Push to origin
+
+        git push origin feature/mono-3.4:feature/mono-3.4
+
+
 ## Getting commits into the spreadsheet
 
 To get the commit sha's and commit subjects into the spreadsheet one can do the following steps:
@@ -40,7 +45,3 @@ To get the commit sha's and commit subjects into the spreadsheet one can do the 
 Then copy the output to the clipboard and paste into LibreOffice Calc. This offers to import the text and allows separation by comma (or fixed width if you use the standard oneline log output).
 
 From LibreOffice you can copy/paste into the Google Spreadsheet.
-
-More to be done here...
-
-https://docs.google.com/a/sil.org/spreadsheet/ccc?key=0At1DviyNgumNdFU4RGEzUTM4QnQ1N0RPQ3o4cUI1S3c&usp=sharing
