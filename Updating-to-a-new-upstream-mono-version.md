@@ -23,6 +23,11 @@ This document explains the workflow when updating to a new upstream mono version
 
 7. Build mono and verify that it works
 
+8. Update the commit sha1's in the new sheet
+
+        git log --format="'%h" 90b2fcd..HEAD | tac - > /tmp/commits
+
+   (replacing `90b2fcd` with the commit sha1 of the merge commit) then open `/tmp/commits` in an editor and copy the contents to the clipboard, then paste it in the first column of the spreadsheet.
 
 ## Getting commits into the spreadsheet
 
