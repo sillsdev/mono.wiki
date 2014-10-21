@@ -93,7 +93,9 @@ b) [fix the bug in _develop_ first, then cherry-pick onto _master_](#approach-b-
 
 * Add a comment to the bug report that links the pull request
 
-* If you need to improve your patch based on comments in the pull request, you can amend the commits in your _bug-12345_ branch and then force-push to myfork again. This will automatically update the pull request. This is fairly safe to do since you work in a separate branch in your fork, so it is very unlikely that anyone else based some work on your change.
+* Send an email to the [mono-devel list](http://lists.ximian.com/mailman/listinfo/mono-devel-list) notifying them about the pull request
+
+* If you need to improve your patch based on comments in the pull request or the mailing list, you can amend the commits in your _bug-12345_ branch and then force-push to myfork again. This will automatically update the pull request. This is fairly safe to do since you work in a separate branch in your fork, so it is very unlikely that anyone else based some work on your change.
 
       `git push -f myfork bug-12345`
 
@@ -139,7 +141,6 @@ b) [fix the bug in _develop_ first, then cherry-pick onto _master_](#approach-b-
 
 * create and commit a unit test that demonstrates the problem. Please mention the bug number in the commit message.
 
-
 * create and commit a fix for the bug. Please mention the bug number in the commit message.
 
 * run all tests and make sure there are no additional failures introduced by your patch:
@@ -180,10 +181,11 @@ b) [fix the bug in _develop_ first, then cherry-pick onto _master_](#approach-b-
 
 * Open _myfork_ github page in a browser (https://github.com/(githubusername)/mono) and create a pull request from _&lt;githubusername&gt;:bug-12345_ branch (head fork) to _mono:master_ (base fork).
 
-
 * Add a comment to the bug report that links the pull request
 
-* If you need to improve your patch based on comments in the pull request, you can amend the commits in your _bug-12345_ branch and then force-push to myfork again. This will automatically update the pull request. This is fairly safe to do since you work in a separate branch in your fork, so it is very unlikely that anyone else based some work on your change.
+* Send an email to the [mono-devel list](http://lists.ximian.com/mailman/listinfo/mono-devel-list) notifying them about the pull request
+
+* If you need to improve your patch based on comments in the pull request or the mailing list, you can amend the commits in your _bug-12345_ branch and then force-push to myfork again. This will automatically update the pull request. This is fairly safe to do since you work in a separate branch in your fork, so it is very unlikely that anyone else based some work on your change.
 
       `git push -f myfork bug-12345`
 
