@@ -28,19 +28,12 @@ _myfork_ - Your personal fork of the upstream mono repo where you upload fixes f
 
 You will need to work with three different remotes as mentioned above. Start by forking the upstream mono repo: login on github, then go to https://github.com/mono/mono and click the button labeled "Fork". Afterwards run the following commands (replacing _&lt;gerritusername&gt;_ and _&lt;githubusername&gt;_ with your gerrit/github user name):
 
-    git clone https://github.com/sillsdev/mono
+    git clone git@github.com:sillsdev/gerrit-support.git
+    git clone git@github.com:sillsdev/mono.git
     cd mono
-    git remote set-url --push origin \
-	    ssh://<gerritusername>@gerrit.lsdev.sil.org:59418/mono
-    git config remote.origin.push "+refs/heads/*:refs/for/develop/*"
+    ../gerrit-support/configure-fo-gerrit ssh://<gerritusername>@gerrit.lsdev.sil.org:59418/mono
     git remote add upstream https://github.com/mono/mono
     git remote add myfork git@github.com:<githubusername>/mono.git
-
-You'll also need the _commit-msg_ hook that creates Change-Id lines in your commit - necessary for patches submitted through gerrit:
-
-    curl -Lo .git/hooks/commit-msg \
-	    https://gerrit.lsdev.sil.org/tools/hooks/commit-msg
-
 
 ## Fixing Mono Bugs
 
