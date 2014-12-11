@@ -26,6 +26,7 @@ In these instructions we assume that the cloned repos are all in `$HOME/develop`
     cd develop/mono-calgary
     # I'm not sure the next line is really needed
     export REFREPODIR=$HOME/develop/mono
+    # sil/3.4.0-8 is the tag you want to create a package for
     ./make-source-package mono sil/3.4.0-8
 
 ### 2. Create binary packages
