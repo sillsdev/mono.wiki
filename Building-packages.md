@@ -29,7 +29,8 @@ In these instructions we assume that the cloned repos are all in `$HOME/develop`
 
 ## 2. Create binary packages
 
-    DISTRIBUTIONS="precise trusty" ~/develop/FwSupportTools/packaging/pbuilder/build-multi.sh mono-sil*.dsc
+    DISTRIBUTIONS="precise trusty" ~/develop/FwSupportTools/packaging/pbuilder/build-multi.sh \
+        mono-sil*.dsc
 
 ## 3. Test and verify package
 
