@@ -43,7 +43,7 @@ Install the package in a VM.
 
 ### 4. Upload package
 
-Upload source package:
+Upload source package (it doesn't really matter what distribution you specify since the source is shared by all distributions):
 
     dput -U llso:ubuntu/trusty-experimental mono-sil_*_source.changes
 
