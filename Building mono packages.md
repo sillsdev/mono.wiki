@@ -55,3 +55,4 @@ Sign and upload binary packages:
 
 # Further information
 * [Packaging](http://linux.lsdev.sil.org/wiki/index.php/Packaging)
+* [Packaging and pbuilder](http://linux.lsdev.sil.org/wiki/index.php/Packaging_using_Pbuilder)
