@@ -23,6 +23,8 @@ In these instructions we assume that the cloned repos are all in `$HOME/develop`
 
 ### 1. Create source package
 
+NOTE: make sure that you're in the develop branch of mono-calgary!
+
     cd develop/mono-calgary
     # I'm not sure the next line is really needed. It should point to the parent
     # directory of mono.
