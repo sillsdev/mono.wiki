@@ -54,7 +54,7 @@ b) [fix the bug in _develop_ first, then cherry-pick onto _master_](#approach-b-
 
 * check if the bug is still happening on the _master_ branch. If not identify the commit that fixed it and cherry-pick that onto _develop_.
 
-* check if there is already a bug report on https://bugzilla.xamarin.com or https://bugzilla.novell.com. If not create a new bug on https://bugzilla.xamarin.com.
+* check if there is already a bug report on https://github.com/mono/mono/issues, https://bugzilla.xamarin.com or https://bugzilla.novell.com. If not create a new bug on https://github.com/mono/mono/issues.
 
 
 ### Approach A: Fix the bug in _master_ first
@@ -65,7 +65,7 @@ b) [fix the bug in _develop_ first, then cherry-pick onto _master_](#approach-b-
 
     `git pull --rebase upstream master`
 
-* create a new feature branch named after the bug number in [Bugzilla](https://bugzilla.xamarin.com):
+* create a new feature branch named after the bug number in [GitHub](https://github.com/mono/mono/issues):
 
       `git checkout -b bug-12345`
 
@@ -129,7 +129,7 @@ b) [fix the bug in _develop_ first, then cherry-pick onto _master_](#approach-b-
 
 	 `git pull --rebase origin develop`
 
-* create a new feature branch named after the bug number in [Bugzilla](https://bugzilla.xamarin.com):
+* create a new feature branch named after the bug number in [GitHub](https://github.com/mono/mono/issues):
 
       `git checkout -b feature/bug-12345`
 
