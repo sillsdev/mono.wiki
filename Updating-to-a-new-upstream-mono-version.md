@@ -9,15 +9,16 @@ This document explains the workflow when updating to a new upstream mono version
         git fetch upstream
         git fetch origin
 
-3. Create a new branch based on the desired upstream version version. This should be the release tag.
+3. Reset the `develop` branch to the desired upstream version version. This should be the release tag.
 
-        git checkout -b feature/mono-3.4 mono-3.4.0
+        git checkout develop
+        git reset --hard mono-5.8.0.127
 
-4. Merge with `develop`, ignoring all commits from `develop`.
+4. Merge with `origin/develop`, ignoring all commits from `develop`.
 
-        git merge -s ours develop
+        git merge -s ours origin/develop
 
-5. In the Google Spreadsheet copy the sheet for the previous version into a new sheet, e.g. Mono 3.4.
+5. In the Google Spreadsheet copy the sheet for the previous version into a new sheet, e.g. Mono 5.8.0.
 
 6. Work through all rows in that spreadsheet (you did the update in step #1, right!?). For the commits that got merged (i.e. the white rows) check that they are included in the new version, otherwise cherry-pick them. Cherry-pick all commits where the pull request is still open (i.e. yellow or orange rows). Order the commits so that all white ones are at the top, followed by the yellow ones and finally the orange ones.
 
@@ -31,7 +32,7 @@ This document explains the workflow when updating to a new upstream mono version
 
 9. Push to origin
 
-        git push origin feature/mono-3.4:feature/mono-3.4
+        git push origin HEAD:develop
 
 
 ## Getting commits into the spreadsheet
